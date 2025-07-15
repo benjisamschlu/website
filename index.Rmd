@@ -20,7 +20,7 @@ output:
  
 #### Postdoctoral fellow in Demography 
 
-#### University of Toronto
+#### Max Planck Institute for Demographic Research
 
 
 Research interests: health inequalities, demography of kinship, and Bayesian demography.

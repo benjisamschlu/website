@@ -8,6 +8,12 @@ knitr::opts_chunk$set(echo = FALSE)
 
 # Peer-reviewed publications
 
+* AL. Potter, __B-S. Schlüter__, M. J. Alexander, CF. J. Yang, M. V Kiang. [Youth experiencing parental death due to cancer](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2836049) _JAMA Network Open_, 8 (7) (2025)
+
+* __B-S. Schlüter__, B. Masquelier, Z. Jamaluddine. [A demographic assessment of the impact of the war in the Gaza Strip on the mortality of children and their parents in 2023](https://link.springer.com/article/10.1186/s12963-025-00369-x) _Population Health Metrics_ 23 (8) (2025)
+
+* B. Masquelier, A. Menashe-Oren, __B-S. Schlüter__, A. Fall, S. Helleringer. [Improving old-age mortality estimation with parental survival histories in surveys](https://www.demographic-research.org/articles/volume/51/45) _Demographic Research_ 51: 1429-1470 (2024)
+
 * __B-S. Schlüter__, D. Alburez-Gutierrez, K. Bibbins-Domingo, M. J. Alexander, M. V Kiang. [Youth experiencing parental death due to drug poisoning and firearm violence in the US, 1999-2020](https://jamanetwork.com/journals/jama/article-abstract/2818482) _JAMA_, 331 (20), 1741-1747 (2024)
 
 * A. Menashe-Oren, B. Masquelier, __B-S. Schlüter__, S. Helleringer. [Estimer la mortalité aux âges élevés dans les pays à données incomplètes: les estimations basées sur la survie des parents sont-elles affectées par des biais de sélection ?](https://www.ined.fr/fr/publications/editions/population/population-2023-n3-4/) _Population_ (french edition) 78 (3), 501-522 (2023)

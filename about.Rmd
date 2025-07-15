@@ -8,7 +8,9 @@ knitr::opts_chunk$set(echo = FALSE)
 
 # Bio
 
-I am a postdoctoral fellow at the [Statistical Department of the University of Toronto](https://www.statistics.utoronto.ca/), conducting research in the [Bayesian Demography Lab](https://www.monicaalexander.com/lab/) under the supervision of [Monica Alexander](https://www.monicaalexander.com/about/). My current research focus on racial/ethnic disparity in the experience of parental loss in the US. 
+I am a postdoctoral fellow at the [Laboratory of Population Dynamics and Sustainable Well-Being](https://www.demogr.mpg.de/en/research_6120/digital_and_computational_demography_zagheni_11666/population_dynamics_and_sustainable_well_being_11670/) at the [Max Planck Institute for Demographic Research](https://www.demogr.mpg.de/en/) under the supervision of [Emilio Zagheni](https://www.zagheni.net/index.html). My current research focus on bereavement experiences of kin (i.e orphanhood). 
+
+Previously, I did a two years postdoctoral fellowship at the [Statistical Department of the University of Toronto](https://www.statistics.utoronto.ca/), conducting research in the [Bayesian Demography Lab](https://www.monicaalexander.com/lab/) under the supervision of [Monica Alexander](https://www.monicaalexander.com/about/). My research focused on racial/ethnic disparity in the experience of parental loss in the US and childlessness estimation for small population in the US. 
 
 I was a PhD student at [UCLouvain](https://uclouvain.be/fr/index.html) (Belgium), in the Center for Demographic Research [(DEMO)](https://uclouvain.be/en/research-institutes/iacchos/demo) under the supervision of [Bruno Masquelier](https://scholar.google.com/citations?user=OHF3hUYAAAAJ&hl=en). My thesis focused on mortality estimation at the subnational level using Bayesian methods. I am interested in statistics, applied mathematics, R, data visualization, open science and science of science. 
 
