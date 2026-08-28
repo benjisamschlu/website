@@ -6,6 +6,8 @@ title: "News"
 knitr::opts_chunk$set(echo = FALSE)
 ```
 
+* __September 1st, 2026__: Started a new role as Deputy Head under [Emilio Zagheni](https://www.zagheni.net/index.html) in the Laboratory of Population Dynamics and Sustainable Well-Being at the Max Planck Institute for Demographic Research (Germany).
+
 * __January 1st, 2025__: Started a postdoctoral fellowship with [Emilio Zagheni](https://www.zagheni.net/index.html) in the Laboratory of Population Dynamics and Sustainable Well-Being at the Max Planck Institute for Demographic Research (Germany).
 
 * __March 1st, 2023__: Started a postdoctoral fellowship with [Monica Alexander](https://www.monicaalexander.com/) at the University of Toronto (Canada).
@@ -13,3 +15,4 @@ knitr::opts_chunk$set(echo = FALSE)
 * __February 6th, 2023__: Publicly defended my thesis entitled _Bayesian Hierarchical Models applied to subnational mortality estimation: three applications_.
 
 * __October 1st, 2019__: Started a PhD with [Bruno Masquelier](https://scholar.google.com/citations?user=OHF3hUYAAAAJ&hl=en&oi=ao) at the Catholic University of Louvain (Belgium).
+
