@@ -462,8 +462,8 @@ d-title {
 </style>
 
 <script src="../../site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
-<link href="../../site_libs/font-awesome-6.4.2/css/all.min.css" rel="stylesheet"/>
-<link href="../../site_libs/font-awesome-6.4.2/css/v4-shims.min.css" rel="stylesheet"/>
+<link href="../../site_libs/font-awesome-6.5.2/css/all.min.css" rel="stylesheet"/>
+<link href="../../site_libs/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet"/>
 <script src="../../site_libs/headroom-0.9.4/headroom.min.js"></script>
 <!--/radix_placeholder_navigation_in_header-->
   <!--radix_placeholder_distill-->
@@ -2078,7 +2078,30 @@ d-article div.sourceCode code, d-article pre code {
 
 
 
-</style>
+
+
+/*-- BLOG POST LIST --*/
+.post-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.post-list li {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: 0.8em;
+}
+
+.post-list .post-date {
+  flex: 0 0 8em;        /* fixed column so titles line up */
+  margin-right: 1.5em;  /* horizontal space between date and title */
+  font-size: 0.8em;
+  white-space: nowrap;
+}
+
+.post-list .post-title {
+  font-weight: bold;
+}</style>
 <style type="text/css">
 /* base style */
 
@@ -2269,6 +2292,7 @@ d-appendix d-footnote-list a.footnote-backlink {
 <a href="../../index.html">Home</a>
 <a href="../../news.html">News</a>
 <a href="../../research.html">Research</a>
+<a href="../../blog.html">Blog</a>
 <a href="../../about.html">About</a>
 <a href="javascript:void(0);" class="nav-toggle">&#9776;</a>
 </div>

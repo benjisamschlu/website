@@ -156,3 +156,26 @@ d-article div.sourceCode code, d-article pre code {
 
 
 
+
+/*-- BLOG POST LIST --*/
+.post-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.post-list li {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: 0.8em;
+}
+
+.post-list .post-date {
+  flex: 0 0 8em;        /* fixed column so titles line up */
+  margin-right: 1.5em;  /* horizontal space between date and title */
+  font-size: 0.8em;
+  white-space: nowrap;
+}
+
+.post-list .post-title {
+  font-weight: bold;
+}

@@ -1,4 +1,39 @@
 ---
-title: "Posts"  # any name you want here
-listing: posts # do this exactly
+title: "Blog"
 ---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+```{r post-list, results='asis'}
+# Build a compact list of posts (date on the left, bold title on the right)
+# from the YAML header of each post in _posts/. Drafts are skipped.
+post_dirs <- list.dirs("_posts", recursive = FALSE)
+
+posts <- lapply(post_dirs, function(dir) {
+  rmd <- list.files(dir, pattern = "\\.Rmd$", full.names = TRUE)
+  if (length(rmd) == 0) return(NULL)
+  meta <- rmarkdown::yaml_front_matter(rmd[1])
+  if (isTRUE(meta$draft)) return(NULL)
+  data.frame(
+    title = meta$title,
+    # older posts use MM-DD-YYYY, newer ones YYYY-MM-DD
+    date  = if (grepl("^\\d{4}-", meta$date)) as.Date(meta$date, "%Y-%m-%d")
+            else as.Date(meta$date, "%m-%d-%Y"),
+    url   = paste0("posts/", basename(dir), "/"),
+    stringsAsFactors = FALSE
+  )
+})
+posts <- do.call(rbind, posts)
+posts <- posts[order(posts$date, decreasing = TRUE), ]
+
+items <- sprintf(
+  '<li><span class="post-date">%s</span><a class="post-title" href="%s">%s</a></li>',
+  format(posts$date, "%b %d, %Y"),
+  posts$url,
+  htmltools::htmlEscape(posts$title)
+)
+
+cat('<ul class="post-list">', items, '</ul>', sep = "\n")
+```
